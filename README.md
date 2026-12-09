@@ -34,18 +34,35 @@ Used Bstrings to read malware output and find the suspicious URL
 Used PEiD to find UPX execute in Brown's profile.
 
 
-<img width="975" height="145" alt="image" src="https://github.com/user-attachments/assets/f5f02f5a-8ef3-4da8-bb3a-ecddd7fe3ff0" />
-
-Created an unpacked version of the UPX file in command prompt.
 
 <img width="1635" height="223" alt="image" src="https://github.com/user-attachments/assets/c6d6038a-0e04-4df3-8ade-77b058d07f07" />
 
 
- then Used Cutter to analyze the data
+Created an unpacked version of the UPX file in command prompt. 
 
  <img width="975" height="518" alt="image" src="https://github.com/user-attachments/assets/a224e084-8f06-419b-b003-4fe93cdfcac9" />
 
+Objective: find the pin in the unpacked UPX file.
+Use Cutter to analyze the data
 
+<img width="945" height="397" alt="image" src="https://github.com/user-attachments/assets/707410f4-cacf-4c97-9436-99babe8d3fa5" />
+
+Successful input of the after executing the UPX file and inputting the pin.
+
+<img width="995" height="348" alt="image" src="https://github.com/user-attachments/assets/18b35c73-8841-48a8-805c-683434593938" />
+
+Created Yara rule to fine XOR file location in server 3, which included an encrypted data file.
+
+<img width="855" height="1241" alt="image" src="https://github.com/user-attachments/assets/68fe752c-6b41-4f80-9be4-16743bad79df" />
+
+decrypted data file
+
+<img width="975" height="535" alt="image" src="https://github.com/user-attachments/assets/889e1ec4-9932-4fd5-96bb-5b6d3ce3f986" />
+
+<img width="975" height="550" alt="image" src="https://github.com/user-attachments/assets/5f919ae0-5e4e-4d76-bd6d-8a4f1839af30" />
+
+
+Successful entering of kill-switch
 
 
 
