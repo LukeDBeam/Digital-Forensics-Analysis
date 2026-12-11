@@ -1,29 +1,37 @@
 # Digital-Forensics-Analysis
 Simulation of a Digital Forensics Incident and Response 
 ## Simulation Description:
-HEB suffered a cybersecurity breach in which the suspect, Benjamin R. Brown, gained unauthorized access to its servers through an SQL injection attack and stole confidential customer data. Brown threatened to release one million customer records to the Dark Web if his monetary demands were not met. The purpose of this forensic investigation is to examine evidence from Brown’s computer and the three HEB servers, identify the malware, decrypt the customer data, and recover the kill-switch password to prevent further data exposure.
+#### HEB suffered a cybersecurity breach in which the suspect, Benjamin R. Brown, gained unauthorized access to its servers through an SQL injection attack and stole confidential customer data. Brown threatened to release one million customer records to the Dark Web if his monetary demands were not met. The purpose of this forensic investigation is to examine evidence from Brown’s computer and the three HEB servers, identify the malware, decrypt the customer data, and recover the kill-switch password to prevent further data exposure.
 
 # Tools:
-## Yara: This is a patern matching tool that helps malware researchers identify and classify malware. A user is able to create a rule, that consists as a set of strings and/or a boolean expression which then can be used to search files with the set pattern or keyword stated in the rule. In this lab I will be using it to find various parts of malware that has infected the server files. 
+Yara: This is a pattern matching tool that helps malware researchers identify and classify malware. A user is able to create a rule, that consists as a set of strings and/or a boolean expression which then can be used to search files with the set pattern or keyword stated in the rule. In this lab I will be using it to find various parts of malware that has infected the server files. 
 ### Yara Rule example
    
-'''   
-   
-   rule Suspicious_IP_Found
-   {
-   	strings:
-   	  $s1 = "68.191.149.136"
-   
-   	condition:
-   	  $s1
-   
-   }
+```yara
+rule Suspicious_IP_Found
+{
+    strings:
+        $s1 = "68.191.149.136"
 
+    condition:
+        $s1
+}
+```
+When this rule is executed in the command line, it will search the respective file for the IP address 68.191.149.136. 
 
-## Bstrings: 
-Cutter
-UPX
-PEiD
+Bstrings: bstrings is a command-line utility that extracts strings from files and directories during digital forensic investigations and malware analysis.
+### Bstrings command prompt: 
+
+```cmd
+
+   bstrings.exe -f malware.exe -o output.txt
+
+```
+This command uses bstrings to extract strings from the malware executable.
+
+Cutter: This application is a open-source graphical reverse-engineering platform powered by Rizin. This tool is able to reverse engineer executable files into C-like pseudocode using an integrated native Ghidra decompiler, which allows the user to examine strings, code functions, imports, and hex dumps.
+UPX: The Ultimate Packer for eXecutables, is an open source executable packer. For this lab I will be unpacking UPX files in order to analyze the executable further.
+PEiD: 
 
 
 <img width="768" height="232" alt="image" src="https://github.com/user-attachments/assets/9139872b-45a0-4f33-b546-f1925f5eb47e" />
